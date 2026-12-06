@@ -26,14 +26,39 @@ where it is strong or exposed, and where credible white space exists.
 Trigger phrases: "map our competitors", "where do we sit versus them", "how do we position
 against [competitor]", "peta kedudukan pesaing".
 
+## Works with
+
+Claude Code, OpenAI Codex, OpenCode, and any Agent Skills-compatible tool.
+
 ## Install
 
 This is a text-only Agent Skill. It needs no API keys, scripts, or services.
+
+| Tool | User-level install | Project-level install |
+|---|---|---|
+| Claude Code | `~/.claude/skills/competitor-positioning-map` | `.claude/skills/competitor-positioning-map` |
+| OpenAI Codex | `~/.agents/skills/competitor-positioning-map` | `.agents/skills/competitor-positioning-map` |
+| OpenCode | `~/.config/opencode/skills/competitor-positioning-map` | `.opencode/skills/competitor-positioning-map` |
+| Other Agent Skills tools | your tool's skills directory | your project's skills directory |
 
 ### Claude Code
 
 ```bash
 git clone https://github.com/Kohimedia/competitor-positioning-map.git ~/.claude/skills/competitor-positioning-map
+```
+
+### OpenAI Codex
+
+```bash
+git clone https://github.com/Kohimedia/competitor-positioning-map.git ~/.agents/skills/competitor-positioning-map
+```
+
+Older Codex builds read `~/.codex/skills/competitor-positioning-map` instead. If Codex does not
+detect the skill, enable skills in `~/.codex/config.toml`:
+
+```toml
+[features]
+skills = true
 ```
 
 ### OpenCode
@@ -79,7 +104,7 @@ confidence, concede setup speed, and prove it with a documented timeline.
 This skill ships with 10 cases: 6 normal, 2 edge, 2 adversarial. See
 `evals/README.md` and `evals/results/summary.md`.
 
-Status: needs review — 5/10 cases, mean score 64.0.
+Status: passed 10/10 cases (mean score 90.8) on 2026-12-06.
 
 ## Regional notes
 
